@@ -3,150 +3,226 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Allwin & Akhila | Holy Matrimony</title>
-    //fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheetet">
-    //cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.cssss">
-    >
+    <title>Allwin & Akhila Wedding Invitation</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:wght@300;400;700&display=swap');
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Roboto', sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            color: #333;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+        }
+        .header {
+            text-align: center;
+            padding: 50px 20px;
+            position: relative;
+        }
+        .cross {
+            font-size: 100px;
+            color: #d4af37;
+            margin-bottom: 20px;
+        }
+        .title {
+            font-family: 'Great Vibes', cursive;
+            font-size: 3em;
+            color: #8b0000;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        .subtitle {
+            font-size: 1.2em;
+            color: #666;
+            margin-top: 10px;
+        }
+        .bible-quote {
+            background: rgba(255,255,255,0.8);
+            padding: 30px;
+            margin: 40px 20px;
+            border-left: 5px solid #d4af37;
+            font-style: italic;
+            text-align: center;
+            font-size: 1.3em;
+            border-radius: 10px;
+        }
+        .couple {
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .groom, .bride {
+            display: inline-block;
+            width: 45%;
+            vertical-align: top;
+            margin: 0 2.5%;
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .name {
+            font-family: 'Great Vibes', cursive;
+            font-size: 2.5em;
+            color: #8b0000;
+            margin: 0 0 10px;
+        }
+        .parents {
+            font-size: 1em;
+            color: #666;
+            margin: 0;
+        }
+        .event {
+            background: white;
+            margin: 40px 20px;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .date {
+            font-size: 2em;
+            color: #8b0000;
+            margin: 0;
+        }
+        .time-location {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        .map-link {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 24px;
+            background: #d4af37;
+            color: white;
+            text-decoration: none;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+        .countdown {
+            background: linear-gradient(135deg, #d4af37, #8b0000);
+            color: white;
+            padding: 40px;
+            margin: 40px 20px;
+            border-radius: 15px;
+            text-align: center;
+        }
+        .countdown h2 {
+            margin: 0 0 20px;
+            font-size: 2em;
+        }
+        .countdown-timer {
+            font-size: 3em;
+            font-weight: bold;
+            font-family: monospace;
+        }
+        .message {
+            background: rgba(255,255,255,0.9);
+            margin: 40px 20px;
+            padding: 40px;
+            border-radius: 15px;
+            text-align: center;
+            font-size: 1.1em;
+            line-height: 1.6;
+        }
+        .rsvp {
+            text-align: center;
+            padding: 40px;
+            background: white;
+            margin: 40px 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        @media (max-width: 768px) {
+            .groom, .bride {
+                width: 90%;
+                margin: 10px 5%;
+                display: block;
+            }
+            .title {
+                font-size: 2.5em;
+            }
+            .countdown-timer {
+                font-size: 2em;
+            }
+        }
+    </style>
 </head>
 <body>
-    <!-- Background music -->
-    <audio id="churchMusic" loop autoplay>
-        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-1.mp3" type="audio/mpeg">
-        <source src="https://www.soundjay.com/misc/church-organ.mp3" type="audio/mpeg">
-    </audio>
-
-    <div class="bg-overlay"></div>
-
     <div class="container">
-        <!-- Parallax church background -->
-        <div class="hero-bg">
-            [image:40]
-        </div>
+        <section class="header">
+            <div class="cross">✝</div>
+            <h1 class="title">Allwin weds Akhila</h1>
+            <p class="subtitle">In Holy Matrimony</p>
+        </section>
 
-        <!-- Header with animated cross -->
-        <div class="header">
-            <div class="cross-symbol">
-                <i class="fas fa-cross"></i>
-            </div>
-            <h1 class="bible-quote">"Therefore what God has joined together, let no one separate." <br><small>Mark 10:9</small></h1>
-        </div>
+        <blockquote class="bible-quote">
+            "And now these three remain: faith, hope and love. But the greatest of these is love." <br>
+            <strong>1 Corinthians 13:13</strong> [web:4]
+        </blockquote>
 
-        <!-- Couple names in RED -->
-        <div class="couple">
+        <section class="couple">
             <div class="groom">
-                <h2 class="red-name">Allwin Antappan</h2>
-                <p>Son of (Rtd. Hav.) Antappan N.D. & Jeena Mathew</p>
-            </div>
-            <div class="heart-symbol">
-                <i class="fas fa-heart"></i>
+                <h2 class="name">Allwin Antappan</h2>
+                <p class="parents">Son of (RTD) Hav Antappan ND & Jeena Mathew</p>
             </div>
             <div class="bride">
-                <h2 class="red-name">Akhila</h2>
-                <p>Daughter of Jose Joseph & Elsammath Antony</p>
+                <h2 class="name">Akhila</h2>
+                <p class="parents">Daughter of Jose Joseph & Elsamma Antony</p>
             </div>
-        </div>
+        </section>
 
-        <!-- Wedding details with church image -->
-        <div class="event-section">
-            [image:41]
-            
-            <div class="event-details">
-                <h3><i class="fas fa-church"></i> Holy Matrimony</h3>
-                <div class="date-time">
-                    <i class="fas fa-calendar-alt"></i>
-                    <span>Saturday, 14th May 2026</span>
-                    <br>
-                    <i class="fas fa-clock"></i>
-                    <span>11:00 AM</span>
-                </div>
-                <div class="location">
-                    <i class="fas fa-map-marker-alt"></i>
-                    <a href="https://maps.app.goo.gl/qNg3tdnQJspSSDXi9" target="_blank">Church Location</a>
-                </div>
-            </div>
-        </div>
+        <section class="event">
+            <h2 style="color: #8b0000; font-family: 'Great Vibes', cursive; font-size: 2.5em;">Holy Wedding Ceremony</h2>
+            <p class="date">Saturday, 14th May 2026</p>
+            <p class="time-location">⏰ 11:00 AM</p>
+            <p class="time-location">📍 [Church Name/Location - Click for Directions]</p>
+            <a href="https://maps.app.goo.gl/qNg3tdnQJspSSDXi9" target="_blank" class="map-link">View on Google Maps</a>
+        </section>
 
-        <!-- Countdown -->
-        <div class="countdown" id="countdown">
-            <h3>Days to the Sacred Union</h3>
-            <div class="countdown-numbers">
-                <div class="count-item">
-                    <span id="days">00</span>
-                    <span>Days</span>
-                </div>
-                <div class="count-item">
-                    <span id="hours">00</span>
-                    <span>Hours</span>
-                </div>
-                <div class="count-item">
-                    <span id="minutes">00</span>
-                    <span>Minutes</span>
-                </div>
-                <div class="count-item">
-                    <span id="seconds">00</span>
-                    <span>Seconds</span>
-                </div>
-            </div>
-        </div>
+        <section class="countdown">
+            <h2>Countdown to the Blessed Day</h2>
+            <div id="countdown-timer" class="countdown-timer">Calculating...</div>
+        </section>
 
-        <!-- Personal message with wedding image -->
-        <div class="message-section">
-            [image:42]
-            
-            <div class="message">
-                <h3>Your Blessings Matter</h3>
-                <p>Dear Beloved Family & Friends,<br><br>
-                We invite you with joy to witness Allwin and Akhila unite in 
-                Holy Matrimony before God and His church. Your prayers and 
-                presence will make this sacred covenant even more blessed.<br><br>
-                <em>"Love is patient, love is kind..."</em><br>
-                <strong>With gratitude,<br>The Families</strong></p>
-            </div>
-        </div>
+        <section class="message">
+            <p>Dear Family and Friends,</p>
+            <p>We are overjoyed to invite you to witness the sacred union of Allwin and Akhila in the presence of our Lord. Your prayers and presence would mean the world to us on this special day.</p>
+            <p>May God bless you abundantly!</p>
+        </section>
 
-        <!-- RSVP -->
-        <div class="rsvp">
-            <h3>Will You Join Us?</h3>
-            <button class="rsvp-btn" onclick="showRsvp()">
-                <i class="fas fa-prayer-hands"></i> Send Your Blessings
-            </button>
-        </div>
-
-        <!-- Footer -->
-        <div class="footer">
-            <p><i class="fas fa-dove"></i> May the Lord richly bless this holy union</p>
-        </div>
+        <section class="rsvp">
+            <h3 style="color: #8b0000;">Your Presence is Requested</h3>
+            <p>Please let us know if you can join us. RSVP by 1st May 2026.</p>
+            <!-- Add RSVP form or contact info here if needed -->
+        </section>
     </div>
 
-    <!-- RSVP Modal -->
-    <div id="rsvpModal" class="modal">
-        <div class="modal-content">
-            <span class="close" onclick="closeRsvp()">&times;</span>
-            <h3>Blessings & RSVP</h3>
-            <form>
-                <input type="text" placeholder="Your Name" required>
-                <input type="email" placeholder="Your Email" required>
-                <select>
-                    <option selected>Gladly Attending 🙏</option>
-                    <option>Praying from afar</option>
-                </select>
-                <textarea placeholder="Share your blessings or prayers..."></textarea>
-                <button type="submit"><i class="fas fa-paper-plane"></i> Send</button>
-            </form>
-        </div>
-    </div>
+    <script>
+        // Countdown Timer
+        function updateCountdown() {
+            const weddingDate = new Date('2026-05-14T11:00:00').getTime();
+            const now = new Date().getTime();
+            const distance = weddingDate - now;
 
-    <script src="script.js"></script>
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            document.getElementById('countdown-timer').innerHTML = `${days}d ${hours}h ${minutes}m ${seconds}s`;
+
+            if (distance < 0) {
+                document.getElementById('countdown-timer').innerHTML = 'The Wedding Day has Arrived!';
+            }
+        }
+
+        setInterval(updateCountdown, 1000);
+        updateCountdown();
+    </script>
 </body>
 </html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Allwin & Akhila | Holy Matrimony</title>
-    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        * {
-            margin
