@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allwin & Akhila | Holy Matrimony</title>
+    //fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheetet">
+    //cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.cssss">
+    >
+</head>
+<body>
+    <!-- Background music -->
+    <audio id="churchMusic" loop autoplay>
+        <source src="https://www.soundjay.com/misc/sounds/bell-ringing-1.mp3" type="audio/mpeg">
+        <source src="https://www.soundjay.com/misc/church-organ.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="bg-overlay"></div>
+
+    <div class="container">
+        <!-- Parallax church background -->
+        <div class="hero-bg">
+            [image:40]
+        </div>
+
+        <!-- Header with animated cross -->
+        <div class="header">
+            <div class="cross-symbol">
+                <i class="fas fa-cross"></i>
+            </div>
+            <h1 class="bible-quote">"Therefore what God has joined together, let no one separate." <br><small>Mark 10:9</small></h1>
+        </div>
+
+        <!-- Couple names in RED -->
+        <div class="couple">
+            <div class="groom">
+                <h2 class="red-name">Allwin Antappan</h2>
+                <p>Son of (Rtd. Hav.) Antappan N.D. & Jeena Mathew</p>
+            </div>
+            <div class="heart-symbol">
+                <i class="fas fa-heart"></i>
+            </div>
+            <div class="bride">
+                <h2 class="red-name">Akhila</h2>
+                <p>Daughter of Jose Joseph & Elsammath Antony</p>
+            </div>
+        </div>
+
+        <!-- Wedding details with church image -->
+        <div class="event-section">
+            [image:41]
+            
+            <div class="event-details">
+                <h3><i class="fas fa-church"></i> Holy Matrimony</h3>
+                <div class="date-time">
+                    <i class="fas fa-calendar-alt"></i>
+                    <span>Saturday, 14th May 2026</span>
+                    <br>
+                    <i class="fas fa-clock"></i>
+                    <span>11:00 AM</span>
+                </div>
+                <div class="location">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <a href="https://maps.app.goo.gl/qNg3tdnQJspSSDXi9" target="_blank">Church Location</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Countdown -->
+        <div class="countdown" id="countdown">
+            <h3>Days to the Sacred Union</h3>
+            <div class="countdown-numbers">
+                <div class="count-item">
+                    <span id="days">00</span>
+                    <span>Days</span>
+                </div>
+                <div class="count-item">
+                    <span id="hours">00</span>
+                    <span>Hours</span>
+                </div>
+                <div class="count-item">
+                    <span id="minutes">00</span>
+                    <span>Minutes</span>
+                </div>
+                <div class="count-item">
+                    <span id="seconds">00</span>
+                    <span>Seconds</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Personal message with wedding image -->
+        <div class="message-section">
+            [image:42]
+            
+            <div class="message">
+                <h3>Your Blessings Matter</h3>
+                <p>Dear Beloved Family & Friends,<br><br>
+                We invite you with joy to witness Allwin and Akhila unite in 
+                Holy Matrimony before God and His church. Your prayers and 
+                presence will make this sacred covenant even more blessed.<br><br>
+                <em>"Love is patient, love is kind..."</em><br>
+                <strong>With gratitude,<br>The Families</strong></p>
+            </div>
+        </div>
+
+        <!-- RSVP -->
+        <div class="rsvp">
+            <h3>Will You Join Us?</h3>
+            <button class="rsvp-btn" onclick="showRsvp()">
+                <i class="fas fa-prayer-hands"></i> Send Your Blessings
+            </button>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p><i class="fas fa-dove"></i> May the Lord richly bless this holy union</p>
+        </div>
+    </div>
+
+    <!-- RSVP Modal -->
+    <div id="rsvpModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeRsvp()">&times;</span>
+            <h3>Blessings & RSVP</h3>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <select>
+                    <option selected>Gladly Attending 🙏</option>
+                    <option>Praying from afar</option>
+                </select>
+                <textarea placeholder="Share your blessings or prayers..."></textarea>
+                <button type="submit"><i class="fas fa-paper-plane"></i> Send</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Allwin & Akhila | Holy Matrimony</title>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        * {
+            margin

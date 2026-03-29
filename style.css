@@ -1,0 +1,422 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.bg-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255,255,255,0.1);
+    backdrop-filter: blur(2px);
+    z-index: -1;
+}
+
+audio {
+    display: none;
+}
+
+/* Hero church background */
+.hero-bg {
+    position: relative;
+    height: 300px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Header */
+.header {
+    margin: 20px 0 40px;
+    padding: 30px 0;
+}
+
+.cross-symbol {
+    font-size: 5rem;
+    color: #8B4513;
+    margin-bottom: 20px;
+    animation: crossGlow 3s ease-in-out infinite alternate;
+    text-shadow: 0 0 20px rgba(139, 69, 19, 0.5);
+}
+
+@keyframes crossGlow {
+    from { filter: drop-shadow(0 0 10px #D4AF37); }
+    to { filter: drop-shadow(0 0 25px #D4AF37); }
+}
+
+.bible-quote {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #2C3E50;
+    margin-bottom: 10px;
+    line-height: 1.6;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.bible-quote small {
+    font-size: 1rem;
+    color: #7F8C8D;
+    font-style: italic;
+}
+
+/* Couple - BOTH NAMES RED */
+.couple {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+    margin: 60px 0;
+    flex-wrap: wrap;
+}
+
+.groom, .bride {
+    flex: 1;
+    min-width: 220px;
+    padding: 20px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.red-name {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2.8rem;
+    color: #DC143C !important; /* Bright red */
+    margin-bottom: 15px;
+    text-shadow: 0 2px 10px rgba(220, 20, 60, 0.3);
+    animation: nameGlow 2s ease-in-out infinite alternate;
+}
+
+@keyframes nameGlow {
+    from { text-shadow: 0 2px 10px rgba(220, 20, 60, 0.3); }
+    to { text-shadow: 0 2px 20px rgba(220, 20, 60, 0.6); }
+}
+
+.groom p, .bride p {
+    color: #34495E;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.heart-symbol {
+    font-size: 3.5rem;
+    color: #DC143C;
+    animation: heartbeat 1.2s ease-in-out infinite;
+}
+
+/* Event section with church image */
+.event-section {
+    position: relative;
+    margin: 50px 0;
+}
+
+.event-section img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+.event-details {
+    background: rgba(255,255,255,0.95);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+}
+
+.event-details h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #2C3E50;
+    margin-bottom: 25px;
+}
+
+.date-time {
+    font-size: 1.3rem;
+    margin-bottom: 20px;
+    color: #34495E;
+}
+
+.date-time i {
+    color: #3498DB;
+    margin-right: 12px;
+    font-size: 1.4rem;
+}
+
+.location a {
+    color: #3498DB;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+}
+
+/* Countdown */
+.countdown {
+    background: linear-gradient(135deg, #667EEA 0%, #764BA2 100%);
+    color: white;
+    padding: 40px 30px;
+    border-radius: 25px;
+    margin: 60px 0;
+    box-shadow: 0 20px 50px rgba(102, 126, 234, 0.4);
+}
+
+.countdown h3 {
+    font-size: 2rem;
+    margin-bottom: 30px;
+    font-family: 'Playfair Display', serif;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+.countdown-numbers {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.count-item {
+    background: rgba(255,255,255,0.25);
+    padding: 25px 20px;
+    border-radius: 20px;
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.2);
+    min-width: 90px;
+    transition: transform 0.3s ease;
+}
+
+.count-item:hover {
+    transform: translateY(-5px);
+}
+
+.count-item span:first-child {
+    display: block;
+    font-size: 3rem;
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Message section */
+.message-section {
+    position: relative;
+    margin: 60px 0;
+}
+
+.message-section img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+}
+
+.message {
+    background: rgba(255,255,255,0.95);
+    padding: 35px;
+    border-radius: 25px;
+    margin: 0 auto;
+    max-width: 700px;
+    box-shadow: 0 15px 45px rgba(0,0,0,0.15);
+    backdrop-filter: blur(10px);
+}
+
+.message h3 {
+    color: #2C3E50;
+    margin-bottom: 25px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+}
+
+.message p {
+    line-height: 1.9;
+    color: #34495E;
+    font-size: 1.15rem;
+    text-align: center;
+}
+
+/* RSVP */
+.rsvp {
+    margin: 60px 0;
+    padding: 40px 20px;
+    background: rgba(255,255,255,0.9);
+    border-radius: 25px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+}
+
+.rsvp h3 {
+    color: #2C3E50;
+    margin-bottom: 25px;
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+}
+
+.rsvp-btn {
+    background: linear-gradient(135deg, #E74C3C, #C0392B);
+    color: white;
+    border: none;
+    padding: 18px 50px;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 0 15px 35px rgba(231, 76, 60, 0.4);
+    font-family: 'Poppins', sans-serif;
+}
+
+.rsvp-btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 25px 50px rgba(231, 76, 60, 0.6);
+}
+
+/* Footer */
+.footer {
+    margin-top: 80px;
+    padding: 40px 20px;
+    color: #7F8C8D;
+    font-style: italic;
+    font-size: 1.1rem;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.footer i {
+    color: #3498DB;
+    margin-right: 15px;
+    font-size: 1.5rem;
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    backdrop-filter: blur(8px);
+}
+
+.modal-content {
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+    margin: 8% auto;
+    padding: 40px;
+    border-radius: 25px;
+    width: 90%;
+    max-width: 550px;
+    position: relative;
+    animation: modalSlide 0.4s ease;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.4);
+}
+
+@keyframes modalSlide {
+    from { transform: translateY(-60px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+.close {
+    position: absolute;
+    right: 25px;
+    top: 20px;
+    font-size: 2.5rem;
+    cursor: pointer;
+    color: #bdc3c7;
+    transition: color 0.3s;
+}
+
+.close:hover {
+    color: #e74c3c;
+}
+
+.modal h3 {
+    margin-bottom: 30px;
+    color: #2C3E50;
+    font-family: 'Playfair Display', serif;
+}
+
+.modal form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.modal input, .modal select, .modal textarea {
+    padding: 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 15px;
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    background: rgba(255,255,255,0.9);
+}
+
+.modal input:focus, .modal select:focus, .modal textarea:focus {
+    outline: none;
+    border-color: #3498DB;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.1);
+}
+
+.modal button[type="submit"] {
+    background: linear-gradient(135deg, #3498DB, #2980B9);
+    color: white;
+    border: none;
+    padding: 18px;
+    border-radius: 15px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.modal button[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(52, 152, 219, 0.4);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .couple {
+        flex-direction: column;
+        gap: 40px;
+    }
+    
+    .countdown-numbers {
+        flex-direction: column;
+        gap: 20px;
+    }
+    
+    .count-item {
+        min-width: auto;
+    }
+    
+    .red-name {
+        font-size: 2.2rem;
+    }
+    
+    .hero-bg, .event-section img, .message-section img {
+        height: 200px;
+    }
+}
